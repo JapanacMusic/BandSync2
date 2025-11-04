@@ -1,0 +1,673 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		655E0BE42EA652DE005DA12E /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 655E0BE32EA652DE005DA12E /* FirebaseAuth */; };
+		655E0BE62EA652DE005DA12E /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 655E0BE52EA652DE005DA12E /* FirebaseFirestore */; };
+		655E0BE82EA652DE005DA12E /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 655E0BE72EA652DE005DA12E /* FirebaseMessaging */; };
+		655E0BEA2EA652DE005DA12E /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 655E0BE92EA652DE005DA12E /* FirebaseStorage */; };
+		655E0C012EA68F45005DA12E /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 655E0C002EA68F45005DA12E /* GoogleService-Info.plist */; };
+		659A14942EA98DB2000E55A1 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 659A14932EA98DB2000E55A1 /* FirebaseAuth */; };
+		659A14962EA98DB2000E55A1 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 659A14952EA98DB2000E55A1 /* FirebaseDatabase */; };
+		659A14982EA98DB2000E55A1 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 659A14972EA98DB2000E55A1 /* FirebaseFirestore */; };
+		659A149A2EA98DB2000E55A1 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 659A14992EA98DB2000E55A1 /* FirebaseMessaging */; };
+		659A149C2EA98DB2000E55A1 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 659A149B2EA98DB2000E55A1 /* FirebaseStorage */; };
+		65C17CF52EAAD9D90064AA9D /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 65C17CF42EAAD9D90064AA9D /* FirebaseAuth */; };
+		65C17CF72EAAD9D90064AA9D /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 65C17CF62EAAD9D90064AA9D /* FirebaseDatabase */; };
+		65C17CF92EAAD9D90064AA9D /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 65C17CF82EAAD9D90064AA9D /* FirebaseFirestore */; };
+		65C17CFB2EAAD9D90064AA9D /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 65C17CFA2EAAD9D90064AA9D /* FirebaseMessaging */; };
+		65C17CFD2EAAD9D90064AA9D /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 65C17CFC2EAAD9D90064AA9D /* FirebaseStorage */; };
+		65E9E91F2EB4FBD800167317 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65E9E91E2EB4FBD800167317 /* HomeView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		652863622EA5B2FD00AE52E2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 652863492EA5B2FA00AE52E2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 652863502EA5B2FA00AE52E2;
+			remoteInfo = BandSync2;
+		};
+		6528636C2EA5B2FD00AE52E2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 652863492EA5B2FA00AE52E2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 652863502EA5B2FA00AE52E2;
+			remoteInfo = BandSync2;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		652863512EA5B2FA00AE52E2 /* BandSync2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BandSync2.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		652863612EA5B2FD00AE52E2 /* BandSync2Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BandSync2Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6528636B2EA5B2FD00AE52E2 /* BandSync2UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BandSync2UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		655E0C002EA68F45005DA12E /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		65E9E91E2EB4FBD800167317 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		652863532EA5B2FA00AE52E2 /* BandSync2 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BandSync2;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6528634E2EA5B2FA00AE52E2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				659A149A2EA98DB2000E55A1 /* FirebaseMessaging in Frameworks */,
+				65C17CF52EAAD9D90064AA9D /* FirebaseAuth in Frameworks */,
+				659A14962EA98DB2000E55A1 /* FirebaseDatabase in Frameworks */,
+				659A149C2EA98DB2000E55A1 /* FirebaseStorage in Frameworks */,
+				655E0BE82EA652DE005DA12E /* FirebaseMessaging in Frameworks */,
+				65C17CF92EAAD9D90064AA9D /* FirebaseFirestore in Frameworks */,
+				659A14942EA98DB2000E55A1 /* FirebaseAuth in Frameworks */,
+				655E0BEA2EA652DE005DA12E /* FirebaseStorage in Frameworks */,
+				65C17CFB2EAAD9D90064AA9D /* FirebaseMessaging in Frameworks */,
+				655E0BE42EA652DE005DA12E /* FirebaseAuth in Frameworks */,
+				65C17CF72EAAD9D90064AA9D /* FirebaseDatabase in Frameworks */,
+				65C17CFD2EAAD9D90064AA9D /* FirebaseStorage in Frameworks */,
+				655E0BE62EA652DE005DA12E /* FirebaseFirestore in Frameworks */,
+				659A14982EA98DB2000E55A1 /* FirebaseFirestore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6528635E2EA5B2FD00AE52E2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		652863682EA5B2FD00AE52E2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		652863482EA5B2FA00AE52E2 = {
+			isa = PBXGroup;
+			children = (
+				652863532EA5B2FA00AE52E2 /* BandSync2 */,
+				652863522EA5B2FA00AE52E2 /* Products */,
+				C9F46D2B3E25263FD4F2207E /* Pods */,
+				655E0C002EA68F45005DA12E /* GoogleService-Info.plist */,
+				65E9E91E2EB4FBD800167317 /* HomeView.swift */,
+			);
+			sourceTree = "<group>";
+		};
+		652863522EA5B2FA00AE52E2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				652863512EA5B2FA00AE52E2 /* BandSync2.app */,
+				652863612EA5B2FD00AE52E2 /* BandSync2Tests.xctest */,
+				6528636B2EA5B2FD00AE52E2 /* BandSync2UITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C9F46D2B3E25263FD4F2207E /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		652863502EA5B2FA00AE52E2 /* BandSync2 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 652863752EA5B2FD00AE52E2 /* Build configuration list for PBXNativeTarget "BandSync2" */;
+			buildPhases = (
+				6528634D2EA5B2FA00AE52E2 /* Sources */,
+				6528634E2EA5B2FA00AE52E2 /* Frameworks */,
+				6528634F2EA5B2FA00AE52E2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				652863532EA5B2FA00AE52E2 /* BandSync2 */,
+			);
+			name = BandSync2;
+			productName = BandSync2;
+			productReference = 652863512EA5B2FA00AE52E2 /* BandSync2.app */;
+			productType = "com.apple.product-type.application";
+		};
+		652863602EA5B2FD00AE52E2 /* BandSync2Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 652863782EA5B2FD00AE52E2 /* Build configuration list for PBXNativeTarget "BandSync2Tests" */;
+			buildPhases = (
+				6528635D2EA5B2FD00AE52E2 /* Sources */,
+				6528635E2EA5B2FD00AE52E2 /* Frameworks */,
+				6528635F2EA5B2FD00AE52E2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				652863632EA5B2FD00AE52E2 /* PBXTargetDependency */,
+			);
+			name = BandSync2Tests;
+			productName = BandSync2Tests;
+			productReference = 652863612EA5B2FD00AE52E2 /* BandSync2Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6528636A2EA5B2FD00AE52E2 /* BandSync2UITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6528637B2EA5B2FD00AE52E2 /* Build configuration list for PBXNativeTarget "BandSync2UITests" */;
+			buildPhases = (
+				652863672EA5B2FD00AE52E2 /* Sources */,
+				652863682EA5B2FD00AE52E2 /* Frameworks */,
+				652863692EA5B2FD00AE52E2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6528636D2EA5B2FD00AE52E2 /* PBXTargetDependency */,
+			);
+			name = BandSync2UITests;
+			productName = BandSync2UITests;
+			productReference = 6528636B2EA5B2FD00AE52E2 /* BandSync2UITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		652863492EA5B2FA00AE52E2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					652863502EA5B2FA00AE52E2 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					652863602EA5B2FD00AE52E2 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 652863502EA5B2FA00AE52E2;
+					};
+					6528636A2EA5B2FD00AE52E2 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 652863502EA5B2FA00AE52E2;
+					};
+				};
+			};
+			buildConfigurationList = 6528634C2EA5B2FA00AE52E2 /* Build configuration list for PBXProject "BandSync2" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 652863482EA5B2FA00AE52E2;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				655E0BE22EA652DE005DA12E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 652863522EA5B2FA00AE52E2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				652863502EA5B2FA00AE52E2 /* BandSync2 */,
+				652863602EA5B2FD00AE52E2 /* BandSync2Tests */,
+				6528636A2EA5B2FD00AE52E2 /* BandSync2UITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6528634F2EA5B2FA00AE52E2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				655E0C012EA68F45005DA12E /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6528635F2EA5B2FD00AE52E2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		652863692EA5B2FD00AE52E2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6528634D2EA5B2FA00AE52E2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				65E9E91F2EB4FBD800167317 /* HomeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6528635D2EA5B2FD00AE52E2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		652863672EA5B2FD00AE52E2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		652863632EA5B2FD00AE52E2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 652863502EA5B2FA00AE52E2 /* BandSync2 */;
+			targetProxy = 652863622EA5B2FD00AE52E2 /* PBXContainerItemProxy */;
+		};
+		6528636D2EA5B2FD00AE52E2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 652863502EA5B2FA00AE52E2 /* BandSync2 */;
+			targetProxy = 6528636C2EA5B2FD00AE52E2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		652863732EA5B2FD00AE52E2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		652863742EA5B2FD00AE52E2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		652863762EA5B2FD00AE52E2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BandSync2/Preview Content\"";
+				DEVELOPMENT_TEAM = 67SZ27C6Y8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.japanac.BandSync2;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		652863772EA5B2FD00AE52E2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BandSync2/Preview Content\"";
+				DEVELOPMENT_TEAM = 67SZ27C6Y8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.japanac.BandSync2;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		652863792EA5B2FD00AE52E2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 67SZ27C6Y8;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.japanac.BandSync2Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BandSync2.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BandSync2";
+			};
+			name = Debug;
+		};
+		6528637A2EA5B2FD00AE52E2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 67SZ27C6Y8;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.japanac.BandSync2Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BandSync2.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BandSync2";
+			};
+			name = Release;
+		};
+		6528637C2EA5B2FD00AE52E2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 67SZ27C6Y8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.japanac.BandSync2UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BandSync2;
+			};
+			name = Debug;
+		};
+		6528637D2EA5B2FD00AE52E2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 67SZ27C6Y8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.japanac.BandSync2UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BandSync2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6528634C2EA5B2FA00AE52E2 /* Build configuration list for PBXProject "BandSync2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				652863732EA5B2FD00AE52E2 /* Debug */,
+				652863742EA5B2FD00AE52E2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		652863752EA5B2FD00AE52E2 /* Build configuration list for PBXNativeTarget "BandSync2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				652863762EA5B2FD00AE52E2 /* Debug */,
+				652863772EA5B2FD00AE52E2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		652863782EA5B2FD00AE52E2 /* Build configuration list for PBXNativeTarget "BandSync2Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				652863792EA5B2FD00AE52E2 /* Debug */,
+				6528637A2EA5B2FD00AE52E2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6528637B2EA5B2FD00AE52E2 /* Build configuration list for PBXNativeTarget "BandSync2UITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6528637C2EA5B2FD00AE52E2 /* Debug */,
+				6528637D2EA5B2FD00AE52E2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		655E0BE22EA652DE005DA12E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.4.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		655E0BE32EA652DE005DA12E /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 655E0BE22EA652DE005DA12E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		655E0BE52EA652DE005DA12E /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 655E0BE22EA652DE005DA12E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		655E0BE72EA652DE005DA12E /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 655E0BE22EA652DE005DA12E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		655E0BE92EA652DE005DA12E /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 655E0BE22EA652DE005DA12E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		659A14932EA98DB2000E55A1 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 655E0BE22EA652DE005DA12E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		659A14952EA98DB2000E55A1 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 655E0BE22EA652DE005DA12E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		659A14972EA98DB2000E55A1 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 655E0BE22EA652DE005DA12E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		659A14992EA98DB2000E55A1 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 655E0BE22EA652DE005DA12E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		659A149B2EA98DB2000E55A1 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 655E0BE22EA652DE005DA12E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		65C17CF42EAAD9D90064AA9D /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 655E0BE22EA652DE005DA12E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		65C17CF62EAAD9D90064AA9D /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 655E0BE22EA652DE005DA12E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		65C17CF82EAAD9D90064AA9D /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 655E0BE22EA652DE005DA12E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		65C17CFA2EAAD9D90064AA9D /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 655E0BE22EA652DE005DA12E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		65C17CFC2EAAD9D90064AA9D /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 655E0BE22EA652DE005DA12E /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 652863492EA5B2FA00AE52E2 /* Project object */;
+}
